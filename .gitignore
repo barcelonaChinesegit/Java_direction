@@ -1,0 +1,68 @@
+# =============== 原有配置 (包含 Flash/C++ 等) ===============
+# Build and Release Folders
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
+
+# Other files and folders
+.settings/
+
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
+
+# 过滤掉不想要文件和文件夹
+*.exe
+*.sln
+*.vcxproj
+*.filters
+*.user
+*.suo
+*.db
+*.ipch
+Debug/
+.vs
+Release/
+
+# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
+# should NOT be excluded as they contain compiler settings and other important
+# information for Eclipse / Flash Builder.
+
+# =============== Java 编译输出 ===============
+# 编译后的字节码文件和打包文件
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# =============== 构建工具缓存 (Maven / Gradle) ===============
+target/
+build/
+.gradle/
+# 注意：团队协作时通常需要保留 Gradle Wrapper
+!gradle/wrapper/gradle-wrapper.jar
+
+# =============== IntelliJ IDEA 配置 (Mac & Windows) ===============
+# IDEA 的项目级或用户级配置文件和编译输出目录
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# =============== 操作系统缓存 (Mac & Windows) ===============
+# Mac 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Windows 系统文件
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
